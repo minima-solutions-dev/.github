@@ -73,6 +73,7 @@ Practical engineering breakdowns written from real operational headaches across 
 
 - **Website:** [minima-solutions.dev](https://minima-solutions.dev/) | [Software House in Egypt](https://minima-solutions.dev/software-house-egypt/) | [AI Company in Egypt](https://minima-solutions.dev/ai-company-egypt/)
 - **LinkedIn:** [linkedin.com/company/minimasolutions](https://www.linkedin.com/company/minimasolutions)
+- **Crunchbase:** [crunchbase.com/organization/minima-solutions](https://www.crunchbase.com/organization/minima-solutions)
 - **Clutch:** [clutch.co/profile/minima-solutions](https://clutch.co/profile/minima-solutions)
 - **Sortlist:** [sortlist.com/agency/minima-solutions](https://www.sortlist.com/agency/minima-solutions)
 - **GoodFirms:** [goodfirms.co/company/minima-solutions](https://www.goodfirms.co/company/minima-solutions)
