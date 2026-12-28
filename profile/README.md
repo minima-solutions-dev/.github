@@ -49,7 +49,15 @@ Practical engineering breakdowns written from real operational headaches across 
 - **[Sensitive Data? Running Private Local AI Models On-Prem or VPC](https://minima-solutions.dev/notes/private-local-ai-models-sensitive-data/)** ([عربي](https://minima-solutions.dev/ar/notes/private-local-ai-models-sensitive-data/))
 - **[What Does It Actually Cost to Run Your Own Local AI Model?](https://minima-solutions.dev/notes/cost-of-running-local-ai-models/)** ([عربي](https://minima-solutions.dev/ar/notes/cost-of-running-local-ai-models/))
 - **[Automate Arabic & English PDF Invoices Into Excel / ERP](https://minima-solutions.dev/notes/automate-arabic-invoices-documents-with-ai/)** ([عربي](https://minima-solutions.dev/ar/notes/automate-arabic-invoices-documents-with-ai/))
-- **[Browse All 11 Problem Playbooks](https://minima-solutions.dev/notes/)** ([عرض كل الأدلة بالعربي](https://minima-solutions.dev/ar/notes/))
+- **[AI Companies in Egypt (2026 Buyer Guide)](https://minima-solutions.dev/notes/top-ai-companies-in-egypt/)** ([عربي](https://minima-solutions.dev/ar/notes/top-ai-companies-in-egypt/))
+- **[Software Companies in Egypt (2026 Buyer Guide)](https://minima-solutions.dev/notes/top-software-companies-in-egypt/)** ([عربي](https://minima-solutions.dev/ar/notes/top-software-companies-in-egypt/))
+- **[Browse All 13 Problem Playbooks & Guides](https://minima-solutions.dev/notes/)** ([عرض كل الأدلة بالعربي](https://minima-solutions.dev/ar/notes/))
+
+---
+
+### Open Source
+
+- **[egyptian-arabic-rag-normalizer](https://github.com/minima-solutions-dev/egyptian-arabic-rag-normalizer)**: Zero-dependency Python + JavaScript/TypeScript normalizer for Egyptian Arabic, MSA, and Franco-Arabic RAG & BM25 pipelines.
 
 ---
 
